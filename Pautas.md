@@ -1,4 +1,4 @@
-### Pautas para una buena organización
+### Pautas de las mejoras para una buena organización
 
 Las pautas para el correcto desarrollo del proyecto son las mismas que las estudiadas en clase.
 
