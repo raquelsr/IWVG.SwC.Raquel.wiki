@@ -2,10 +2,10 @@
 
 Las pautas para el correcto desarrollo del proyecto son las mismas que las estudiadas en clase.
 
-Los nombres de las ramas se crean a partir del nombre del ticket asignado. Por ejemplo: si la numeración del ticket es **#2**, la rama deberá ser **issue#2**. 
+ * Los nombres de las ramas se crean a partir del nombre del ticket asignado. Por ejemplo: si la numeración del ticket es **#2**, la rama deberá ser **issue#2**. 
 
-Se mencionará al realizar el commit la clase modificada y el método implementado. Por ejemplo: **Clase Point - sumaResta()**
+ * Se mencionará al realizar el commit la clase modificada y el método implementado. Por ejemplo: **Clase Point - sumaResta()**
 
-**No olvidar forzar el commit** cuando se vayan a incluir los cambios a la rama develop, para que sea visible.
+ * **No olvidar forzar el commit** cuando se vayan a incluir los cambios a la rama develop, para que sea visible.
 
 Para cualquier imprevisto, ponerse en contacto con el arquitecto. 
