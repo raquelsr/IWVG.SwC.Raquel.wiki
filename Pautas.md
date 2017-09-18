@@ -1,0 +1,7 @@
+### Pautas para una buena organización
+
+Las pautas para el correcto desarrollo del proyecto son las mismas que las estudiadas en clase.
+
+Los nombres de las ramas se crean a partir del nombre del ticket asignado. Por ejemplo: si la numeración del ticket es **#2**, la rama deberá ser **issue#2**. 
+
+Se mencionará al realizar el commit 
