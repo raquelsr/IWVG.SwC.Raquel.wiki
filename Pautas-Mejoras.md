@@ -6,4 +6,6 @@ Los nombres de las ramas se crean a partir del nombre del ticket asignado. Por e
 
 Se mencionará al realizar el commit la clase modificada y el método implementado. Por ejemplo: **Clase Point - sumaResta()**
 
+**No olvidar forzar el commit ** cuando se vayan a incluir los cambios a la rama develop, para que sea visible.
+
 Para cualquier imprevisto, ponerse en contacto con el arquitecto. 
