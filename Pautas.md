@@ -8,4 +8,6 @@ Las pautas para el correcto desarrollo del proyecto son las mismas que las estud
 
  * **No olvidar forzar el commit** cuando se vayan a incluir los cambios a la rama develop, para que sea visible.
 
+ * Cerrar el ticket una vez se haya realizado la tarea.
+
 Para cualquier imprevisto, ponerse en contacto con el arquitecto. 
