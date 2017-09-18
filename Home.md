@@ -2,4 +2,4 @@
 
 Desarrollo de la práctica de software colaborativo. 
 
-En estos enlaces se podrá encontrar la [documentación](../Documentación) necesaria y las pautas(/Pautas) a seguir para el desarrollo.
+En estos enlaces se podrá encontrar la [documentación](../wiki/Documentación) necesaria y las pautas(/Pautas) a seguir para el desarrollo.
