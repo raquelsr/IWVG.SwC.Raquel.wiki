@@ -1,1 +1,5 @@
-Welcome to the IWVG.SwC.Raquel wiki!
+# Welcome to the IWVG.SwC.Raquel wiki!
+
+Desarrollo de la práctica de software colaborativo. 
+
+En estos enlaces se podrá encontrar la documentación(/Documentación) necesaria y las pautas(/Pautas) a seguir para el desarrollo.
