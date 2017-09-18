@@ -4,4 +4,6 @@ Las pautas para el correcto desarrollo del proyecto son las mismas que las estud
 
 Los nombres de las ramas se crean a partir del nombre del ticket asignado. Por ejemplo: si la numeración del ticket es **#2**, la rama deberá ser **issue#2**. 
 
-Se mencionará al realizar el commit 
+Se mencionará al realizar el commit la clase modificada y el método implementado. Por ejemplo: **Clase Point - sumaResta()**
+
+Para cualquier imprevisto, ponerse en contacto con el arquitecto. 
